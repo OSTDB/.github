@@ -59,7 +59,7 @@ Building a game library app, a Discord bot or a music widget? Grab the data as
 JSON, CSV or SQLite from the [soundtracks repo](https://github.com/OSTDB/soundtracks),
 or use the [REST API](https://ostdb.net/api).
 
-The data is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/):
+The data is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/):
 non-commercial use, with credit and a link to [ostdb.net](https://ostdb.net).
 
 ---
